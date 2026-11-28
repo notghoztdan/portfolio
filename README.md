@@ -14,7 +14,7 @@
 ## Week 1: About Me
 
 ### About Me
-Hi, I'm Daniel. And I've been into computers since I was really young, and I spend most of my free time learning about different areas of tech. I've got a lot of hands-on experience building, taking apart, and fixing PCs. I know my way around Windows and macOS.
+Hi, I'm Daniel. And I've been into computers since I was young, and I spend most of my free time learning about different tech. I've got a lot of hands-on experience building, taking apart, and fixing PCs.
 
 Outside of college, I do a bit of local IT support in my area. Some of which the main jobs I've done include:
 * Building custom PCs, fixing broken systems, and doing deep cleans
