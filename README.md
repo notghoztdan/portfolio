@@ -20,7 +20,7 @@ Outside of college, I do a bit of local IT support in my area. Some of which the
 * Building custom PCs, fixing broken systems, and doing deep cleans
 * Upgrading RAM, installing SSDs, and swapping out CPUs
 * Replacing screens and batteries on iPhones and iPads
-* Removing viruses and sorting out software issues
+* Removing viruses and fixing software issues
 
 ### My Strengths & What I'm Currently Doing
 
