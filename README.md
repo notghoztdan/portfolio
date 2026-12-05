@@ -67,7 +67,7 @@ To get my Core 1 & Core 2 and ESP Work, I depend on a few main tools:
 
 ### My Confidence Levels (Most to Least Confident)
 1. **Microsoft Word & PowerPoint (High Confidence):** I've used this since i was 10 and am pretty confident in making a powerpoint or writing my classwork down.
-3. **Cisco Packet Tracer (Getting There):** I know the basics and can build networks, but I am trying to get better at using.
+2. **Cisco Packet Tracer (Getting There):** I know the basics and can build networks, but I am trying to get better at using.
 
 ### How My Setup Helps Me Solve Problems
 Having these tools helps me alot, especially for our **ESP (Employer Set Project)** prep. Using **Cisco Packet Tracer** It lets me make/test a whole network in a digital environment and test everything out safely before we actually build or touch anything in real life. If something breaks in Packet Tracer, it's easy to see why and fix it without messing up physical hardware. 
@@ -83,7 +83,7 @@ A real-world example would be why cybersecurity matters is the **Change Healthca
 
 ### The Impact on the People, Companies, and Society
 * **What it did to Individuals:** Millions of patients had their private medical and personal data stolen, and many couldn't get their prescriptions or treatments paid for on time because the systems were offline.
-* **The aftermath for bussniesses:** Pharmacies, hospitals, and clinics lost alot of money as they couldn't process insurance claims for weeks, while Change Healthcare had to pay billions for damages done to the company.
+* **The aftermath for busniesses:** Pharmacies, hospitals, and clinics lost alot of money as they couldn't process insurance claims for weeks, while Change Healthcare had to pay billions for damages done to the company.
 * **Bigger picture for society:** It showed how one weak thing in a major IT system can stop healthcare across an entire country and cause real-world chaos to regular people.
 
 ### The Responsibility in Tech You should take 
@@ -102,8 +102,8 @@ For me, acting like a real IT professional comes down to how YOU handle yourself
 
 ## Week 5: Industry Inspiration & My Technical Direction
 
-### Careers I an interested in OR Companies That Interest Me
-My main goal in the tech industry is to become either an **IT Engineer**, **Network Engineer**, **IT Support engineer** or **Systems Engineer**. When I'm looking at major companies in my opinon I see **Cisco** and **Oracle** stand out the most because of their hardware, networking infrastructure, and how database/cloud systems run in almost every major business. Another area where I want to work IT in is in international oil & gas companies, Telecommunications and technology companies, embassies and large organisations rather than picking local IT support jobs in the future.
+### Careers & Companies I Am Interested in. 
+My main goal in the tech industry is to become either an **IT Engineer**, **Network Engineer**, **IT Support engineer** or **Systems Engineer**. When I'm looking at major companies in my opinion I see **Cisco** and **Oracle** stand out the most because of their hardware, networking infrastructure, and how database/cloud systems run in almost every major business. Another area where I want to work IT in is in international oil & gas companies, Telecommunications and technology companies, embassies and large organisations rather than picking local IT support jobs in the future.
 
 ### How My Interests Have Grown
 Before starting this course, I mostly focused on single PCs and building them, repairing hardware, and fixing simple OS issues. Since starting DSS, I have been more interested in **Networking** and **Windows Server**. Seeing how lots of computers connect together and get managed from a central server is interesting.
@@ -120,10 +120,10 @@ As my interest in networking has grown, there are two specific things I want to 
 ### Looking Back So Far
 I am at my best when doing hands-on work and practical troubleshooting at home. Fixing physical PC hardware, checking firewall rules, or testing setups in Packet Tracer, I like figuring out how systems actually work. Over the few weeks, my interests have grown from just fixing computers to wanting to understand networks with Windows Server 2019.
 
-### What It Means to Be a IT Professional
+### What It Means to Be an IT Professional
 This year taught me that being an IT Professional isn't just about knowing how to fix a computer. You have to be confident in what you know, make smart but informed guesses when diagnosing a problem, and with also staying calm and respectful with everyone.
 
-### What I want to promise my self to do for Year 2
-* **Grades:** Pass all my exams with **at least a C grade**.
+### What I want to promise myself to do for Year 2
+* **Grades:** Pass all my exams with **at least a B grade**.
 * **Technical:** Learn how to make a subnet, making Ethernet cables, and using Cisco Packet Tracer and Windows Server.
 * **Next Step After College:** I will use my grades to try land a **Level 6 Degree Apprenticeship** so I can start working as an IT Engineer.
