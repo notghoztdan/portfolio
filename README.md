@@ -33,8 +33,8 @@ Outside of college, I do a bit of local IT support in my area. Some of which the
 
 ### Future Goals
 * **This Year:** Focus on improving my study habits.
-* **After College:** I want to start a Level 4 apprenticeship and work my way up to a Level 6 Bachelor's degree.
-* **Long Term:** Once I've got my degree and experience sorted, I want to move to Erbil, In Kurdistan.
+* **After College:** I want to start a Level 6 apprenticeship and work my way up to a Bachelor's degree with the experience.
+* **Long Term:** Once I've got my degree and experience done, I want to move to Erbil, In Kurdistan.
 
 ---
 
@@ -53,7 +53,7 @@ Since Remote Desktop was working fine, I knew the connection and IP address were
 ### Looking Back at it Now
 Checking the firewall worked straight away because I didn't waste time checking cables or resetting the network when I already knew RDC worked. 
 
-The best thing I got was **pattern recognition**. Since I know which firewall rule caused the block, I'll remember it immediately if it happens again. Being able to figure out a solution once and apply that pattern to future problems speeds up my troubleshooting alot.
+The best thing I got was **pattern recognition**. Since I know which firewall rule caused the block, I'll remember it immediately if it happens again. Being able to figure out a solution once and apply that pattern to future problems, will help speed up my troubleshooting alot.
 
 ---
 
@@ -62,6 +62,7 @@ The best thing I got was **pattern recognition**. Since I know which firewall ru
 ### Tools & Systems I Use
 To get my Core 1 & Core 2 and ESP Work, I depend on a few main tools:
 * **Microsoft Word & PowerPoint:** I use these for writing up my classwork, and presenting to my class.
+* **Google Notebook:** I use this to summarize powerpoints and help me write it down, create quizzes and podcasts.
 * **Cisco Packet Tracer:** I use this for networking labs to build, configure, and test network topologies virtually.
 
 ### My Confidence Levels (Most to Least Confident)
