@@ -4,7 +4,7 @@
 ### Contents
 * [Week 1: About Me](#week-1-about-me)
 * [Week 2: How I Solve Problems](#week-2-how-i-solve-problems)
-* [Week 3: My Development Environment](#week-3-my-development-area)
+* [Week 3: My Development Area](#week-3-my-development-area)
 * [Week 4: Security, Ethics and Professional Responsibility](#week-4-security-ethics-and-professional-responsibility)
 * [Week 5: Industry Inspiration & My Technical Direction](#week-5-industry-inspiration--my-technical-direction)
 * [Week 6: Year 1 Reflection](#week-6-year-1-reflection)
