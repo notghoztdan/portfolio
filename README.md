@@ -121,9 +121,9 @@ As my interest in networking has grown, there are two specific things I want to 
 I am at my best when doing hands-on work and practical troubleshooting at home. Fixing physical PC hardware, checking firewall rules, or testing setups in Packet Tracer, I like figuring out how systems actually work. Over the few weeks, my interests have grown from just fixing computers to wanting to understand networks with Windows Server 2019.
 
 ### What It Means to Be a IT Professional
-This year taught me that being an IT Professional isn't just about knowing how to fix a computer. You have to be confident in what you know, make smart but informed guesses when diagnosing a problem, and with also staying calm and respectful with colleagues.
+This year taught me that being an IT Professional isn't just about knowing how to fix a computer. You have to be confident in what you know, make smart but informed guesses when diagnosing a problem, and with also staying calm and respectful with everyone.
 
 ### What I want to promise my self to do for Year 2
 * **Grades:** Pass all my exams with **at least a C grade**.
 * **Technical:** Learn how to make a subnet, making Ethernet cables, and using Cisco Packet Tracer and Windows Server.
-* **Next Step After College:** I will use my grades to try land a **Level 4 Degree Apprenticeship** so I can start working as an IT Engineer.
+* **Next Step After College:** I will use my grades to try land a **Level 6 Degree Apprenticeship** so I can start working as an IT Engineer.
