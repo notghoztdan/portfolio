@@ -48,12 +48,12 @@ In IT, fixing any issue is only half the job understanding and *why* it broke an
 - **The Problem:** During a ESP session with Pete, I could not `ping` my server from another PC on the network, even though I was still able to connect to it via Remote Desktop (RDC) without any issues.
 - **First Attempt:** My inital thought was to verify basic network connectivity and checking that the server was on the right network, had a valid IP address, and was reachable from my PC.
 - **Obstacles:** Normal network checks didn't reveal any fault because Remote Desktop worked fine, proving the physical connection was working fine. The obstacle was figuring out why one type of traffic (RDC) was allowed.
-- **Changes in Approach:** Because RDC ruled out a hardware or IP issue, I stopped checking cables and network settings and started escalating over to third line support and moved my focus to the firewall. I logged into the server via RDC and opened **Windows Defender Firewall** to check the inbound rules.
+- **Changes in Approach:** Because RDC ruled out a hardware or IP issue, I stopped checking the cables and network settings and started escalating over to third line support and moved my focus to the firewall. I logged into the server via RDC and opened **Windows Defender Firewall** to check the inbound rules.
 **pattern recognition** Recognizing that some connectivity (RDC working while ping fails) points straight to a firewall rule.
 
 ### Guided Thinking & Self-Evaluation
 
-- **What Worked Well:** Using Remote Desktop to eliminate network issues first saved a lot of time. Instead of restarting any network adapters or switching cables, I managed to find the issue which was the firewall.
+- **What Worked Well:** Using Remote Desktop to eliminate network issues saved a lot of time. Instead of restarting any network adapters or switching cables, I managed to find the issue which was the firewall.
 - **What Could Be Improved:** Next time, instead of manually scrolling through every inbound firewall rule, I could check the firewall on powershell to see what could be causing it.
 ---
 
