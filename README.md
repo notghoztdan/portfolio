@@ -40,21 +40,21 @@ Outside of college, I do a bit of local IT support in my area. Some of which the
 
 ## Week 2: How I Solve Problems
 
-### The Challenge
-During ESP with Pete, We ran into a weird network issue where I couldn't `ping` my workstation at all, even though I was still able to Remote Desktop (RDC) straight into it without any problems. 
+### Why Reflective Problem Solving Matters in IT
+In IT, fixing any issue is only half the job understanding and *why* it broke and how you dealt with it is what actually makes you better at the job. Looking back at how you solved any problem stops you from making the same mistakes again and it helps build useful knowledge for next time it happens, and makes troubleshooting a lot faster under pressure. Employers don't expect junior technicians to know every answer straight away, they want to see that you can think through a problem logically, and when your first idea doesn't work then we can learn from past fixes.
 
-### What We Did to Fix It
-Since Remote Desktop was working fine, I knew the connection and IP address were fine, which meant something on the machine was specifically blocking ping requests. 
+### Structured Problem Mapping: ESP Server Ping Issue
 
-1. So I logged into the workstation via Remote Desktop.
-2. Then I went straight to the **Firewall settings** to check the inbound rules and see what was blocking the connection.
-3. After looking through the setup, I found the specific application/rule that was stopping the machine from responding to pings and disabled it so traffic could get through.
+- **The Problem:** During a ESP session with Pete, I could not `ping` my server from another PC on the network, even though I was still able to connect to it via Remote Desktop (RDC) without any issues.
+- **First Attempt:** My inital thought was to verify basic network connectivity and checking that the server was on the right network, had a valid IP address, and was reachable from my PC.
+- **Obstacles:** Normal network checks didn't reveal any fault because Remote Desktop worked fine, proving the physical connection was working fine. The obstacle was figuring out why one type of traffic (RDC) was allowed.
+- **Changes in Approach:** Because RDC ruled out a hardware or IP issue, I stopped checking cables and network settings and started escalating over to third line support and moved my focus to the firewall. I logged into the server via RDC and opened **Windows Defender Firewall** to check the inbound rules.
+**pattern recognition** Recognizing that some connectivity (RDC working while ping fails) points straight to a firewall rule.
 
-### Looking Back at it Now
-Checking the firewall worked straight away because I didn't waste time checking cables or resetting the network when I already knew RDC worked. 
+### Guided Thinking & Self-Evaluation
 
-The best thing I got was **pattern recognition**. Since I know which firewall rule caused the block, I'll remember it immediately if it happens again. Being able to figure out a solution once and apply that pattern to future problems, will help speed up my troubleshooting alot.
-
+- **What Worked Well:** Using Remote Desktop to eliminate network issues first saved a lot of time. Instead of restarting any network adapters or switching cables, I managed to find the issue which was the firewall.
+- **What Could Be Improved:** Next time, instead of manually scrolling through every inbound firewall rule, I could check the firewall on powershell to see what could be causing it.
 ---
 
 ## Week 3: My Development Area
