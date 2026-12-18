@@ -7,7 +7,7 @@
 * [Week 3: My Development Area](#week-3-my-development-area)
 * [Week 4: Security, Ethics and Professional Responsibility](#week-4-security-ethics-and-professional-responsibility)
 * [Week 5: Industry Inspiration & My Technical Direction](#week-5-industry-inspiration--my-technical-direction)
-* [Week 6: Reflection](#week-6-year-1-reflection)
+* [Week 6: Reflection](#week-6-reflection)
 
 ---
 
