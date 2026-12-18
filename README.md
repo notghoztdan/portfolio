@@ -60,7 +60,7 @@ In IT, fixing any issue is only half the job understanding and *why* it broke an
 ## Week 3: My Development Area
 
 ### Tools & Systems I Use
-To get my Core 1, Core 2 and ESP Work, I depend on a few programs:
+To get my Core 1, Core 2 and ESP Work Done, I depend on a few programs:
 * **Microsoft Word & PowerPoint:** I use these for writing up my notes, and presenting to my friends.
 * **Google Notebook:** I use this to summarize powerpoints and help me write it down, create quizzes and flashcards.
 * **Cisco Packet Tracer:** I use this for networking labs to build, configure, and test network topologies virtually.
