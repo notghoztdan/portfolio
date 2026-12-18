@@ -7,7 +7,7 @@
 * [Week 3: My Development Area](#week-3-my-development-area)
 * [Week 4: Security, Ethics and Professional Responsibility](#week-4-security-ethics-and-professional-responsibility)
 * [Week 5: Industry Inspiration & My Technical Direction](#week-5-industry-inspiration--my-technical-direction)
-* [Week 6: Year 1 Reflection](#week-6-year-1-reflection)
+* [Week 6: Reflection](#week-6-year-1-reflection)
 
 ---
 
@@ -115,7 +115,7 @@ As my interest in networking has grown, there are two specific things I want to 
 
 ---
 
-## Week 6: Year 1 Reflection
+## Week 6: Reflection
 
 ### Looking Back So Far
 I am at my best when doing hands-on work and practical troubleshooting at home. Fixing physical PC hardware, checking firewall rules, or testing setups in Packet Tracer, I like figuring out how systems actually work. Over the few weeks, my interests have grown from just fixing computers to wanting to understand networks with Windows Server 2019.
