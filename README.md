@@ -60,14 +60,14 @@ In IT, fixing any issue is only half the job understanding and *why* it broke an
 ## Week 3: My Development Area
 
 ### Tools & Systems I Use
-To get my Core 1 & Core 2 and ESP Work, I depend on a few main tools:
-* **Microsoft Word & PowerPoint:** I use these for writing up my classwork, and presenting to my class.
-* **Google Notebook:** I use this to summarize powerpoints and help me write it down, create quizzes and podcasts.
+To get my Core 1, Core 2 and ESP Work, I depend on a few programs:
+* **Microsoft Word & PowerPoint:** I use these for writing up my notes, and presenting to my friends.
+* **Google Notebook:** I use this to summarize powerpoints and help me write it down, create quizzes and flashcards.
 * **Cisco Packet Tracer:** I use this for networking labs to build, configure, and test network topologies virtually.
 
 ### My Confidence Levels (Most to Least Confident)
 1. **Microsoft Word & PowerPoint (High Confidence):** I've used this since i was 10 and am pretty confident in making a powerpoint or writing my classwork down.
-2. **Cisco Packet Tracer (Getting There):** I know the basics and can build networks, but I am trying to get better at using.
+2. **Cisco Packet Tracer (Getting There):** I know the basics and can build networks, but I am trying to get better at using as we are mostly using this in ESP.
 
 ### How My Setup Helps Me Solve Problems
 Having these tools helps me alot, especially for our **ESP (Employer Set Project)** prep. Using **Cisco Packet Tracer** It lets me make/test a whole network in a digital environment and test everything out safely before we actually build or touch anything in real life. If something breaks in Packet Tracer, it's easy to see why and fix it without messing up physical hardware. 
